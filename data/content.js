@@ -245,7 +245,7 @@ window.SITE = {
       desc:   { en: "Asian Youth Science and Technology Exchange Program, Joint Research Activities (Category B)", zh: "亚洲青少年科技交流项目，共同研究活动类（B类）" }
     },
     {
-      title:  { en: "“[Participant] Unveiling the List” Project, Ministry of Industry and Information Technology (MIIT)", zh: "[参与] 工业和信息化部 · “揭榜挂帅”项目" },
+      title:  { en: "[Participant] “Unveiling the List” Project, Ministry of Industry and Information Technology (MIIT)", zh: "[参与] 工业和信息化部 · “揭榜挂帅”项目" },
       period: "2025 – 2026",
       desc:   { en: "Basic Telecom Network Security S&amp;T Innovation Task: Research on 5G-A Communication-Sensing Integrated Lightweight Security Technology", zh: "基础电信网络安全科技创新任务：5G-A通信感知一体轻量化安全技术研究" }
     }
