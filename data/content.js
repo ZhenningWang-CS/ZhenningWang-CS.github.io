@@ -315,7 +315,7 @@ window.SITE = {
     secExperience:   { en: "Experience",                      zh: "个人履历" },
     secNews:         { en: "News",                            zh: "最新动态" },
     secPublications: { en: "Publications",                    zh: "论文成果" },
-    secProjects:     { en: "Research Projects (Participant)", zh: "科研项目（参与）" },
+    secProjects:     { en: "Research Projects",               zh: "科研项目" },
     secAwards:       { en: "Honors & Awards",                 zh: "荣誉获奖" },
     secVisits:       { en: "Academic Visits",                 zh: "交流访问" },
 
@@ -328,7 +328,7 @@ window.SITE = {
   },
 
   footer: {
-    en: "© 2026 Zhenning Wang · School of Computer Science and Engineering, NJUST<br><span style='font-size:0.9em;color:#777;'>Last updated: 2026-10-30</span>",
-    zh: "© 2026 王振宁 · 南京理工大学计算机科学与工程学院<br><span style='font-size:0.9em;color:#777;'>最后更新：2026-10-30</span>"
+    en: "© 2026 Zhenning Wang · School of Computer Science and Engineering, NJUST<br><span style='font-size:0.9em;color:#777;'>Last updated: 2026-12-22</span>",
+    zh: "© 2026 王振宁 · 南京理工大学计算机科学与工程学院<br><span style='font-size:0.9em;color:#777;'>最后更新：2026-12-22</span>"
 }
 };
