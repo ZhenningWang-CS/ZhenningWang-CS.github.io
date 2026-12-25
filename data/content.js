@@ -216,31 +216,37 @@ window.SITE = {
   },
 
   /* ------------------------------------------------------------------
-   * 八、科研项目（参与）
+   * 八、科研项目
    * ------------------------------------------------------------------ */
+   projects: [
+    {
+      title:  { en: "[PI] Open Projects of Hubei Provincial Key Laboratory of Transportation Internet of Things Technology", zh: "[主持] 交通物联网技术湖北省重点实验室开放课题" },
+      period: "2027.01 – 2027.12",
+      desc:   { en: "Research on Vehicle Scheduling and Active Verification Methods for Traffic Crowdsensing", zh: "面向交通群智感知的车辆调度与主动验证方法研究" }
+    },
   projects: [
     {
-      title:  { en: "National Natural Science Foundation of China (NSFC) - General Program", zh: "国家自然科学基金 · 面上项目" },
+      title:  { en: "[Participant] National Natural Science Foundation of China (NSFC) - General Program", zh: "[参与] 国家自然科学基金 · 面上项目" },
       period: "2022 – 2025",
       desc:   { en: "Research on Resource Optimization and Incentive Mechanism in Mobile Edge Computing", zh: "移动边缘计算中的资源优化和激励机制研究" }
     },
     {
-      title:  { en: "National Key R&D Program of China (Young Scientist Project), MOST", zh: "科技部 · 国家重点研发计划（青年科学家项目）" },
+      title:  { en: "[Participant] National Key R&D Program of China (Young Scientist Project), MOST", zh: "[参与] 科技部 · 国家重点研发计划（青年科学家项目）" },
       period: "2025 – 2027",
       desc:   { en: "Cyberspace Security Governance: Key Technologies for Cross-Domain Collaborative Defense of Critical Infrastructure in Large Hub Navigation", zh: "网络空间安全治理专项：大型枢纽通航关基设施跨域联动防御关键技术" }
     },
     {
-      title:  { en: "Hubei Province Major Consultancy Program", zh: "湖北省重大调研课题基金项目" },
+      title:  { en: "[Participant] Hubei Province Major Consultancy Program", zh: "[参与] 湖北省重大调研课题基金项目" },
       period: "2024",
       desc:   { en: "Research on Coordinated Development of Intelligent Connected Vehicles and Smart Cities", zh: "推动智能网联汽车与智慧城市协同发展研究" }
     },
     {
-      title:  { en: "Sakura Science Program, Japan Science and Technology Agency (JST)", zh: "日本科学技术振兴机构 · 樱花科技计划" },
+      title:  { en: "[Participant] Sakura Science Program, Japan Science and Technology Agency (JST)", zh: "[参与] 日本科学技术振兴机构 · 樱花科技计划" },
       period: "2024",
       desc:   { en: "Asian Youth Science and Technology Exchange Program, Joint Research Activities (Category B)", zh: "亚洲青少年科技交流项目，共同研究活动类（B类）" }
     },
     {
-      title:  { en: "“Unveiling the List” Project, Ministry of Industry and Information Technology (MIIT)", zh: "工业和信息化部 · “揭榜挂帅”项目" },
+      title:  { en: "“[Participant] Unveiling the List” Project, Ministry of Industry and Information Technology (MIIT)", zh: "[参与] 工业和信息化部 · “揭榜挂帅”项目" },
       period: "2025 – 2026",
       desc:   { en: "Basic Telecom Network Security S&amp;T Innovation Task: Research on 5G-A Communication-Sensing Integrated Lightweight Security Technology", zh: "基础电信网络安全科技创新任务：5G-A通信感知一体轻量化安全技术研究" }
     }
