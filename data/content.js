@@ -224,7 +224,6 @@ window.SITE = {
       period: "2027.01 – 2027.12",
       desc:   { en: "Research on Vehicle Scheduling and Active Verification Methods for Traffic Crowdsensing", zh: "面向交通群智感知的车辆调度与主动验证方法研究" }
     },
-  projects: [
     {
       title:  { en: "[Participant] National Natural Science Foundation of China (NSFC) - General Program", zh: "[参与] 国家自然科学基金 · 面上项目" },
       period: "2022 – 2025",
